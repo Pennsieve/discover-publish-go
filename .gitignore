@@ -1,0 +1,21 @@
+# Binaries
+/bin/
+/build/
+/publish
+
+# Go
+*.test
+*.out
+coverage.txt
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local
