@@ -14,7 +14,7 @@ services:
       retries: 30
 
   minio:
-    image: minio/minio:latest
+    image: chainguard/minio:latest
     command: server /data --address ":9000" --console-address ":9001"
     environment:
       MINIO_ROOT_USER: test
